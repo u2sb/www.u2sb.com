@@ -2,46 +2,52 @@ name: deploy
 on:
   push:
     branches:
-      - master
       - main
 permissions:
-  contents: write
-
+  contents: read
+concurrency:
+  group: "deploy-${{ github.ref }}"
+  cancel-in-progress: false
 env:
   TZ: Asia/Shanghai
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: Setup Pnpm
-        uses: pnpm/action-setup@v2
+        uses: pnpm/action-setup@v6
         with:
-          version: latest
+          version: 12.26.0
           run_install: false
       - name: Setup Node
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: "26"
           cache: "pnpm"
       - name: Build
         env:
-          NODE_OPTIONS: --max_old_space_size=8192
-        continue-on-error: true
+          NODE_OPTIONS: --max-old-space-size=8192
         run: |
-          pnpm install
+          pnpm install --frozen-lockfile
           pnpm run build
-          chmod +x tools/leanify
-          tools/leanify -i 50 -p dist || true
-      - name: Deploy gh-page
-        uses: peaceiris/actions-gh-pages@v3
+      - name: Upload artifact
+        id: upload
+        uses: actions/upload-artifact@v7
         with:
-          publish_dir: ./dist
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          user_name: "github-actions[bot]"
-          user_email: "github-actions[bot]@users.noreply.github.com"
-      - name: Deploy site
+          name: dist
+          path: dist
+          retention-days: 1
+          if-no-files-found: error
+      - name: Trigger site rebuild
+        env:
+          HOOK_URL: ${{ secrets.ACTIONS_HOOK_URL }}
+          DOWNLOAD_URL: ${{ github.api_url }}/repos/${{ github.repository }}/actions/artifacts/${{ steps.upload.outputs.artifact-id }}/zip
         run: |
-          /usr/bin/sleep 5s
-          wget -O- ${{ secrets.ACTIONS_HOOK_URL }} > /dev/null
+          if [ -z "$HOOK_URL" ]; then
+            echo "ACTIONS_HOOK_URL 未配置，跳过"
+            exit 0
+          fi
+          curl -fsS -G --data-urlencode "url=$DOWNLOAD_URL" "$HOOK_URL" > /dev/null
