@@ -9,8 +9,10 @@ export default {
   name: "vuepress-plugin-copyjs",
 
   onPrepared: (app: App) => {
-    jsWatcher = watch(path.join(app.dir.source(), "/**/*.js"), {
-      ignored: /(^|[\/\\])\../,
+    jsWatcher = watch(app.dir.source(), {
+      ignored: (filePath, stats) =>
+        /(^|[\/\\])\./.test(filePath) ||
+        (stats?.isFile() === true && !filePath.endsWith(".js")),
     });
 
     jsWatcher.on("add", (sourceFilePath) => {

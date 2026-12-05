@@ -19,8 +19,7 @@ export default defineUserConfig({
         ViteImageOptimizer({
           includePublic: true,
           logStats: true,
-          cache: true,
-          cacheLocation: "node_modules/.cache/image-optimizer",
+          cache: false,
         }),
       ],
     },
