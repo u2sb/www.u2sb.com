@@ -3,10 +3,11 @@ on:
   push:
     branches:
       - main
+      - docs-dev
 permissions:
-  contents: read
+  contents: write
 concurrency:
-  group: "deploy-${{ github.ref }}"
+  group: "deploy-site"
   cancel-in-progress: false
 env:
   TZ: Asia/Shanghai
@@ -20,7 +21,7 @@ jobs:
       - name: Setup Pnpm
         uses: pnpm/action-setup@v6
         with:
-          version: 12.26.0
+          version: 12.27.0
           run_install: false
       - name: Setup Node
         uses: actions/setup-node@v7
@@ -33,21 +34,23 @@ jobs:
         run: |
           pnpm install --frozen-lockfile
           pnpm run build
-      - name: Upload artifact
-        id: upload
-        uses: actions/upload-artifact@v7
+      - name: Deploy gh-pages
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          name: dist
-          path: dist
-          retention-days: 1
-          if-no-files-found: error
-      - name: Trigger site rebuild
+          publish_dir: ./dist
+          publish_branch: gh-pages
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          user_name: "github-actions[bot]"
+          user_email: "github-actions[bot]@users.noreply.github.com"
+          commit_message: "deploy: ${{ github.sha }}"
+          force_orphan: true
+      - name: Trigger site reload
         env:
           HOOK_URL: ${{ secrets.ACTIONS_HOOK_URL }}
-          DOWNLOAD_URL: ${{ github.api_url }}/repos/${{ github.repository }}/actions/artifacts/${{ steps.upload.outputs.artifact-id }}/zip
         run: |
           if [ -z "$HOOK_URL" ]; then
             echo "ACTIONS_HOOK_URL 未配置，跳过"
             exit 0
           fi
-          curl -fsS -G --data-urlencode "url=$DOWNLOAD_URL" "$HOOK_URL" > /dev/null
+          sleep 5
+          curl -fsS --max-time 30 "$HOOK_URL" || echo "hook 调用失败，忽略"
