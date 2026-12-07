@@ -1,59 +1,95 @@
 ---
-title: SbModbus
-
+title: 沙比 Modbus
+icon: mdi:lan-connect
 order: 0010
 dir:
-  order: 0020
+  order: 0010
 ---
 
-也许是性能最好的 Modbus 库，支持 `Modbus RTU` , `Modbus RTU Over TCP` , `Modbus TCP`
+# 沙比 Modbus
 
-[Nuget](https://www.nuget.org/packages/SbModbus/)
+Modbus 帧的构造、校验和请求-响应配对。TCP、串口、管道各自成包，协议层只认传输接口。
 
-## 特点
+[NuGet](https://www.nuget.org/packages/SbModbus/)
 
-- 高性能 使用 Span 和 Memory 构建高性能 Modbus 库
-- 轻量级 不包含硬件接口部分
-- 高易用 使用源生成器，不局限于大小端，支持 DCBA ABCD BADC CDAB 四种编码方式
+## 装什么
 
-## 进度
+```bash
+dotnet add package SbModbus
+dotnet add package SbModbus.TcpStream          # 以太网
+dotnet add package SbModbus.SerialPortStream   # 串口
+dotnet add package SbModbus.PipeStream         # 命名管道 / 匿名管道
+```
 
-### Master
+主包加至少一个传输包。四个包必须同版本，混版本能编译，运行时报 `TypeLoadException`。
 
-#### Class 0:
+## 三十秒示例
 
-- [x] FC03: ReadHoldingRegisters
-- [x] FC10: WriteMultipleRegisters
+```csharp
+using System.Net;
+using SbModbus.Protocol.Modbus.ModbusClient;
+using SbModbus.TcpStream;
 
-#### Class 1:
+var transport = new TcpClientTransport
+{
+    RemoteAddress = IPAddress.Parse("192.168.1.101"),
+    RemotePort = 502
+};
 
-- [x] FC01: ReadCoils
-- [x] FC02: ReadDiscreteInputs
-- [x] FC04: ReadInputRegisters
-- [x] FC05: WriteSingleCoil
-- [x] FC06: WriteSingleRegister
+transport.Init();                     // 先 Init
+if (!await transport.ConnectAsync())   // 失败返回 false，不抛
+{
+    throw new InvalidOperationException("连接失败");
+}
 
-### Slave
+using var client = new ModbusTcpClient(transport) { RetryCount = 3 };
 
-#### Class 0:
+var registers = await client.ReadHoldingRegistersAsync(1, 0, 10);  // 大端字节
+var coils = await client.ReadCoilsAsync(1, 0, 16);                 // BitMemory
+await client.WriteSingleRegisterAsync(1, 0, (ushort)0x1234);
+```
 
-- [ ] FC03: ReadHoldingRegisters
-- [ ] FC16: WriteMultipleRegisters
+## 支持范围
 
-#### Class 1:
+| 组合 | 传输 | 客户端 |
+|---|---|---|
+| Modbus RTU | 串口 | `ModbusRtuClient` |
+| RTU over TCP | TCP | `ModbusRtuClient` |
+| Modbus TCP | TCP | `ModbusTcpClient` |
 
-- [ ] FC01: ReadCoils
-- [ ] FC02: ReadDiscreteInputs
-- [ ] FC04: ReadInputRegisters
-- [ ] FC05: WriteSingleCoil
-- [ ] FC06: WriteSingleRegister
+| 功能码 | 客户端 | 服务端 |
+|---|---|---|
+| 01 / 02 / 03 / 04 / 05 / 06 / 15 / 16 | 有 | 有 |
+| 07 / 20 / 21 / 22 / 23 / 24 | 仅枚举 | 回 `IllegalFunction` |
 
-## 注意事项
+不支持 Modbus ASCII。
 
-本项目仍处于开发阶段，存在部分已知和未知 BUG，后续接口可能会有修改，不建议用于生产环境。
+## 包
 
-This project is still under development and contains some known and unknown bugs. Future interfaces may undergo changes, so it is not recommended for use in production environments.
+| 包 | 内容 |
+|---|---|
+| `SbModbus` | 协议、`ITransport` 抽象 |
+| `SbModbus.TcpStream` | TCP / UDP / UDS |
+| `SbModbus.SerialPortStream` | 串口 |
+| `SbModbus.PipeStream` | 命名管道、匿名管道 |
 
-## 感谢
+`SbModbus.Tool` 是调试助手，源码在仓库里，不随包发布。
 
-- [FluentModbus](https://github.com/Apollo3zehn/FluentModbus) - [MIT](https://github.com/Apollo3zehn/FluentModbus/blob/dev/LICENSE.md)
+## 目标框架
+
+主包 `netstandard2.0` / `netstandard2.1` / `net6.0` / `net8.0` / `net10.0` / `net11.0`，传输包多一个 `net462`。
+
+## 性能
+
+8 字节 RTU 请求帧解析 85 ns，CRC16 计算 3.4 ns，均不分配。链路才是瓶颈：9600 波特率下一帧光传输就 8 ms 以上。数字和方法见[性能](performance.md)。
+
+## 文档
+
+- [快速上手](getting-started.md)
+- [客户端](client.md) / [服务端](server.md) / [监听](monitor.md)
+- [协议](protocol.md) / [传输](transports.md)
+- [配置与排障](operations.md) / [调试助手](tool.md)
+
+## 状态
+
+仍在开发，接口可能调整。1.x 的 `IModbusStream` 体系已经换成 `ITransport`，同步方法删掉了，具体实现拆成三个传输包。

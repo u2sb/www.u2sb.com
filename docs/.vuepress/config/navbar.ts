@@ -20,6 +20,10 @@ export default navbar([
         link: "SbModbus/",
       },
       {
+        text: "沙比 BitConverter",
+        link: "SbBitConverter/",
+      },
+      {
         text: "弹幕服务器",
         link: "Danmu.Server/",
       },
