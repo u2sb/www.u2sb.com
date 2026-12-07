@@ -3,7 +3,6 @@ on:
   push:
     branches:
       - main
-      - docs-dev
 permissions:
   contents: write
 concurrency:
@@ -39,6 +38,7 @@ jobs:
         with:
           publish_dir: ./dist
           publish_branch: gh-pages
+          cname: www.u2sb.com
           github_token: ${{ secrets.GITHUB_TOKEN }}
           user_name: "github-actions[bot]"
           user_email: "github-actions[bot]@users.noreply.github.com"
