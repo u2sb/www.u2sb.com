@@ -14,7 +14,7 @@ order: 0070
 |---|---|---|
 | `ITransportConnection` | 生命周期 | `Init`、`ConnectAsync`、`DisconnectAsync`、`ReconnectAsync`、`IsConnected`、`Name` |
 | `ITransportIO` | 收发 | `OnDataReceived`、`OnDataSent`、`ReadAsync`、`WriteAsync` |
-| `ITransport` | 事务锁 + 接收环 | `LockAsync`、`OpenReader`、`ReceiveCapacity`、`State` |
+| `ITransport` | 事务锁 + 接收环 | `LockAsync`、`OpenReader`、`State`、`BufferedBytes`、`OnStateChanged` |
 
 ```csharp
 transport.Init();
@@ -29,11 +29,13 @@ if (!await transport.ConnectAsync(ct))
 字节先进环形缓冲，协议层主动取，没有回调直接处理的路径。
 
 ```csharp
-await using (var lt = await transport.LockAsync(ct))
+using (var lt = await transport.LockAsync(ct))
 {
     var read = await lt.ReadAsync(buffer, ct);
 }
 ```
+
+锁句柄只实现 `IDisposable`，用 `using`，不要 `await using`。
 
 或者用读取器：
 
@@ -53,7 +55,7 @@ reader.Advance(consumed);
 
 ## 状态与重连
 
-`Disconnected` → `Connecting` → `Connected` → `Disconnecting`。
+`Disconnected` → `Connecting` → `Connected` → `Disconnecting`。状态变化经 `OnStateChanged` 事件广播，`BufferedBytes` 随时可查当前环内字节数。
 
 `ReconnectAsync()` 有单飞仲裁，并发调用只执行一次。`ConnectAsync` / `DisconnectAsync` 没有，会先作废在飞的重连再直接执行。
 
@@ -90,7 +92,7 @@ transport.Init();
 
 ### UDS
 
-`UdsClientTransport`，`SocketPath` 指 socket 文件。`net462` / `netstandard2.0` 上是存根，用时抛 `PlatformNotSupportedException`。
+`UdsClientTransport`，`SocketPath` 指 socket 文件。`net462` / `netstandard2.0` 上是存根，`Init()` 即抛 `PlatformNotSupportedException`。
 
 ### 串口
 

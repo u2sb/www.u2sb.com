@@ -97,6 +97,8 @@ FrameParser.ResyncUnknownFunctionCodes = true;
 
 这是进程级静态开关，影响所有客户端。
 
+配套的姊妹开关是 `ProtocolFrameValidation.Strict`：默认对 CRC 错、TCP 协议标识非法、byteCount 不匹配只警告并跳帧；置 `true` 后改为抛协议异常。严格模式适合在测试里把坏帧暴露出来，现场长期跑别开。
+
 ## 最小配置
 
 ```csharp

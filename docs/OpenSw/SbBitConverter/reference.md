@@ -39,6 +39,8 @@ void ApplyEndiannessPerElement(Span<byte> buffer, int elementSize, BigAndSmallEn
 
 `ToByteArray(bool)` 是旧重载：`false` = `DCBA`，`true` = `ABCD`。容器成员只接受枚举，别传 `bool`，否则会静默落到旧重载。
 
+基元类型（`int` / `long` / `float` / `double` / `Half` / `Int128` 等）还有一组按类型展开的扩展：`WithEndianness(bool)` / `ApplyEndianness(bool)` 就地翻转、`AsReadOnlyByteSpan()` 直取字节视图；`Memory<T>.Cast<TTo>()` 做零拷贝的内存重解释，目标长度为装得下的最大元素数。
+
 ## Span 与基元
 
 ```csharp

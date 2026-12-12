@@ -64,7 +64,7 @@ Console.WriteLine($"{back.Temperature} {back.Humidity}");   // 25 60
 
 - 目标框架：`netstandard2.0`、`netstandard2.1`、`net6.0`、`net8.0`、`net10.0`、`net11.0`
 - 生成器要求宿主 Roslyn ≥ 4.3；低于这个版本构建会报 `SBBITCONVERTER0001`
-- 生成的代码按 C# 7.3 语法输出，项目不用开 `preview`
+- 生成的代码按 C# 7.3 语法输出，项目不用开 `preview`；开启 `GenerateExtendedApi` 时 View / ReadOnlyView 用了 C# 8 范围语法
 
 ## 性能
 

@@ -99,7 +99,7 @@ while (!ct.IsCancellationRequested)
 - `Timeout occurred after 2000 milliseconds`：等响应超时
 - `Retry more than 3 times`：重试耗尽
 
-`ExceptionCode = 255` 表示本地错误。`IsRetryable` 区分链路噪声和协议异常。`RawFrame` 带原始帧十六进制。
+`ExceptionCode = 255` 表示本地错误。`IsRetryable` 区分链路噪声和协议异常。要原始帧字节，用传输层的 `OnDataReceived` / `OnDataSent` 事件。
 
 协议异常（非法地址、设备故障）从不重试，`RetryOnCrcError` 也管不到它们。
 

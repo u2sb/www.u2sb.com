@@ -16,7 +16,7 @@ order: 0120
 | 帧长多一截 | `char` 当 1 字节用了 | 换 `byte` |
 | `AsSpan()` 越界 | `ElementSize` 与元素尺寸不符 | 对齐两者 |
 | 传 `true` 后模式不对 | 落到旧 `ToByteArray(bool)` | 传枚举 |
-| net8 上 `Locker` 报 CS0246 | 0.9.0 之前的老包 | 升级 |
+| 低目标上调 `Locker` 的 `Lock` 专有 API 编译不过 | `Locker` 在旧目标是 `object` | 只用 `lock` 语句，或升 net9+ |
 | 一直抛 `TypeInitializationException` | `Lazy = false` 且构造失败 | 查第一次构造异常 |
 
 ## 编译报 CS0636

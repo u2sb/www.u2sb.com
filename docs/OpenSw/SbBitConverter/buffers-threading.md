@@ -82,18 +82,18 @@ await using (await _lock.LockAsync(ct))
 ## ReaderWriterLockSlim
 
 ```csharp
-using (_rw.Read())
+using (_rw.EnterReadLockScope())
 {
     // 读
 }
 
-using (_rw.Write())
+using (_rw.EnterWriteLockScope())
 {
     // 写
 }
 ```
 
-`Read()` / `Write()` / `UpgradeableRead()` 三个作用域，语义和 BCL 一致。
+`EnterReadLockScope()` / `EnterWriteLockScope()` / `EnterUpgradeableReadLockScope()` 三个作用域，语义和 BCL 一致，另有对应的 `TryEnter...` 变体。
 
 ## 怎么选
 

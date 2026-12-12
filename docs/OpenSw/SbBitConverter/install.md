@@ -64,7 +64,7 @@ SBBITCONVERTER0001: SbBitConverter 源生成器已被禁用，因为需要 Rosly
 
 ## 语言版本
 
-生成代码是普通 C# 7.3 语法，不依赖 `preview`。你的项目用什么语言版本都行。
+基础生成代码是普通 C# 7.3 语法，不依赖 `preview`。开启 `GenerateExtendedApi` 时 View / ReadOnlyView 用了范围运算符（C# 8），对应目标需要语言版本 8 以上。
 
 ## 运行时依赖
 

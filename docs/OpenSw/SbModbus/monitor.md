@@ -13,7 +13,7 @@ using var client = new ModbusRtuClient(transport);
 
 client.OnFrameObserved += (sender, frame) =>
 {
-    Console.WriteLine($"{frame.SlaveId} FC{frame.FunctionCode:X2} {(frame.IsRequestLike ? "请求" : "响应")}");
+    Console.WriteLine($"{frame.SlaveId} FC{frame.FunctionCode:X2} {(frame.Status == ModbusResponse.ResponseStatus.Requesting ? "请求" : "响应")}");
 };
 
 client.StartMonitor();
@@ -40,7 +40,7 @@ await foreach (var frame in client.ObservedFrames!.ReadAllAsync(ct))
 }
 ```
 
-回调在接收线程上同步执行。要异步处理就写进 Channel 自己消费。Channel 无界，长期不消费会涨内存。
+回调由后台分发循环串行执行，不在接收线程上。要异步处理就写进 Channel 自己消费。Channel 无界，长期不消费会涨内存。
 
 ## 过滤
 

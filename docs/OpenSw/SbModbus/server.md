@@ -85,7 +85,11 @@ server.AddHandler(new ModbusRegistersWriteHandler(0, 10, args =>
 
 处理器在请求线程上同步执行，别做长耗时操作。`Start` / `Count` 是关心的地址区间。
 
-线圈用 `ModbusCoilsWriteHandler`，`OldData` 是 `BitMemory`。
+线圈用 `ModbusCoilsWriteHandler`，`OldData` 是 `BitMemory`。不需要的处理器用 `RemoveHandler` 移除。
+
+## 响应字段
+
+`ModbusResponse` 除了数据，还带 `ExceptionCode`、`Message` / `Error`（本地错误时的描述）与 `Status`（`Ready` / `Requesting` / `Success` / `Timeout` / `Exception`）。
 
 ## 队列与超时
 
