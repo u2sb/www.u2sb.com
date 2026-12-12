@@ -1,0 +1,1136 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="https://www.u2sb.com/atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <id>https://www.u2sb.com/</id>
+  <title>帅比网</title>
+  <updated>2026-12-12T16:30:17.614Z</updated>
+  <generator>@vuepress/plugin-feed</generator>
+  <link rel="self" href="https://www.u2sb.com/atom.xml"/>
+  <link rel="alternate" href="https://www.u2sb.com/"/>
+  <contributor>
+    <name>MonoLogueChi</name>
+  </contributor>
+  <entry>
+    <title type="text">开源硬件</title>
+    <id>https://www.u2sb.com/OpenHw/</id>
+    <link href="https://www.u2sb.com/OpenHw/"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>OBS 导播键盘</h2>
+<ol>
+<li><a href="/OpenHw/ObsKeyboard/SB00/" target="_blank">SB00</a></li>
+</ol>
+<h2>相机电池</h2>
+<ol>
+<li><a href="/OpenHw/CameraBattery/DMW-BLK22/" target="_blank">DMW-BLK22 松下相机假电池</a></li>
+</ol>
+]]></summary>
+    <published>2020-01-27T21:50:53.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">开源软件</title>
+    <id>https://www.u2sb.com/OpenSw/</id>
+    <link href="https://www.u2sb.com/OpenSw/"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <published>2020-01-27T21:50:53.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">弹幕服务器</title>
+    <id>https://www.u2sb.com/OpenSw/Danmu.Server/</id>
+    <link href="https://www.u2sb.com/OpenSw/Danmu.Server/"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>开源地址</h2>
+<h2>这是什么？</h2>
+<p>这是一个通用弹幕服务器，包括但不限于以下播放器可以使用：</p>
+<ul class="task-list-container">
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://github.com/MoePlayer/DPlayer" target="_blank" rel="noopener noreferrer">Dplayer</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://github.com/zhw2590582/ArtPlayer" target="_blank" rel="noopener noreferrer">ArtPlayer</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled">理论上所有支持弹幕的播放器都可以.</label></li>
+</ul>]]></summary>
+    <published>2022-05-18T17:03:27.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">ArtPlayer 弹幕</title>
+    <id>https://www.u2sb.com/OpenSw/Danmu.Server/artplayer-danmu.html</id>
+    <link href="https://www.u2sb.com/OpenSw/Danmu.Server/artplayer-danmu.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>适合 ArtPlayer 使用的弹幕</p>
+<h2>API V2</h2>
+<h3>解析 BiliBili 弹幕</h3>
+<h4>解释</h4>
+<ul>
+<li><code>bvid</code> 视频 bvid</li>
+<li><code>p</code> 分 P，例如 <code>1</code> <code>2</code>，省略时默认为 <code>1</code></li>
+<li><code>format</code> 数据格式，<code>json</code></li>
+</ul>
+<h4>API</h4>
+<ul>
+<li><code>/api/art/bilibili/v2/{bvid}.{format}</code></li>
+<li><code>/api/art/bilibili/v2/{bvid}/{p:int}.{format}</code></li>
+</ul>]]></summary>
+    <published>2022-05-18T17:26:25.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">DPlayer 弹幕</title>
+    <id>https://www.u2sb.com/OpenSw/Danmu.Server/dplayer-danmu.html</id>
+    <link href="https://www.u2sb.com/OpenSw/Danmu.Server/dplayer-danmu.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>适合 DPlayer 使用的弹幕</p>
+<h2>示例</h2>
+<details class="hint-container details"><summary>点击查看</summary>
+<div ref="dp"></div>
+<div class="language-html" data-highlighter="shiki" data-ext="html" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-html"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">div</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> ref</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">=</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379">"dp"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">>&#x3C;/</span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">div</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">></span></span></code></pre></div><div class="language-js" data-highlighter="shiki" data-ext="js" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-js"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">script</span><span style="--shiki-light:#986801;--shiki-light-font-style:inherit;--shiki-dark:#D19A66;--shiki-dark-font-style:italic"> setup</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">import </span><span style="--shiki-light:#383A42;--shiki-dark:#C678DD">{</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75"> ref</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">, </span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75">nextTick</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">, </span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75">onBeforeUnmount</span><span style="--shiki-light:#383A42;--shiki-dark:#C678DD"> }</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> from 'vue'</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">const dp = ref(null)</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">let player = null</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">const initPlayer = async () => </span><span style="--shiki-light:#383A42;--shiki-dark:#C678DD">{</span></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">  await</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF"> nextTick</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">  if</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2">!</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">dp</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">value</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">) </span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75">return</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">  </span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#E06C75">  const</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> { </span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">default</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75"> DPlayer</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> } </span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2">=</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> await</span><span style="--shiki-light:#383A42;--shiki-dark:#61AFEF"> import</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379">'dplayer'</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#E06C75">  player</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2"> =</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> new</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF"> DPlayer</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">({</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">    container</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B"> dp</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">value</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">    video</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">      url</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> 'https://danmu.u2sb.com/assets/video/1214946209-1-192.mp4'</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">    danmaku</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">      api</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> 'https://danmu.u2sb.com/api/dp/bilibili/'</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">      id</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> 'cENuyhsT2rMOCohK'</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">      addition</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> [</span></span>
+<span class="line"><span style="--shiki-light:#50A14F;--shiki-dark:#98C379">        'https://danmu.u2sb.com/api/dp/bilibili/v3/BV1JP41167xK.json'</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">      ],</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">    },</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">  })</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#C678DD">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">initPlayer()</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">onBeforeUnmount(() => </span><span style="--shiki-light:#383A42;--shiki-dark:#C678DD">{</span></span>
+<span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">  if</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75">player</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">) </span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">player</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">destroy</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">()</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#C678DD">}</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">)</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">script</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">></span></span></code></pre></div><div class="hint-container tip">
+<p class="hint-container-title">提示</p>
+<p>一定要把 <code>id</code> 改掉，别 TM 傻逼呵呵的直接用我测试视频的 id 直接就写上去了，自己想办法随便生成一个随机字符串。</p>
+</div>
+</details>]]></summary>
+    <published>2022-05-18T17:26:25.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">在宝塔面板安装</title>
+    <id>https://www.u2sb.com/OpenSw/Danmu.Server/install-on-baota.html</id>
+    <link href="https://www.u2sb.com/OpenSw/Danmu.Server/install-on-baota.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<div class="hint-container tip">
+<p class="hint-container-title">提示</p>
+<p>宝塔面板实在是太复杂了，研究了两天没搞懂，只能搞个大概的教程，本文仅供参考。</p>
+</div>
+<h2>基础环境</h2>
+<ul>
+<li>Ubuntu Server 20.04</li>
+<li>宝塔 7.9.2</li>
+</ul>
+<h2>上传可执行文件</h2>
+<p>上传可执行文件到服务器，上传位置由你自己决定，确保自己能找到，我测试的时候直接上传压缩包，然后用宝塔面板解压没有反应，不知道是我这里的 bug 还是整个宝塔面板都有问题，建议不使用压缩包，直接拖整个文件夹上去。</p>]]></summary>
+    <published>2022-07-12T21:00:46.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">安装和基本介绍</title>
+    <id>https://www.u2sb.com/OpenSw/Danmu.Server/install.html</id>
+    <link href="https://www.u2sb.com/OpenSw/Danmu.Server/install.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>基本介绍</h2>
+<p>这是一个通用的弹幕服务器，并且可以解析 B 站的视频弹幕。</p>
+<h2>安装</h2>
+<div class="hint-container caution">
+<p class="hint-container-title">警告</p>
+<p>后面的教程戾气较重，心理承受能力差的别看，别对号入座。</p>
+</div>
+<div class="hint-container warning">
+<p class="hint-container-title">注意</p>
+<p>目前 2.x 版本未正式发布，如想要体验，可以使用我搭建好的服务器，或者是到 QQ 群里下载测试版。</p>
+</div>]]></summary>
+    <published>2022-05-18T17:03:27.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">公共服务</title>
+    <id>https://www.u2sb.com/OpenSw/Overview/public-service.html</id>
+    <link href="https://www.u2sb.com/OpenSw/Overview/public-service.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<p>我们提供的免费公共服务</p>
+]]></summary>
+    <published>2020-06-06T00:00:00.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">沙比 BitConverter</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>把 C# 的 struct 按你指定的字节序写出去、读回来。特性标一次，剩下由源生成器在编译期补齐，运行时不碰反射。</p>
+<p>独立包，和 Modbus 没有依赖关系。</p>
+<h2>装包</h2>
+<div class="language-bash" data-highlighter="shiki" data-ext="bash" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-bash"><span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">dotnet</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> add</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> package</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> SbBitConverter</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">数组容器</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/array-container.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/array-container.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>定长同类型元素，用 <code>[SbBitConverterArray]</code>。生成器把它排成连续内存，编码走批量路径。</p>
+<h2>声明</h2>
+<div class="language-csharp" data-highlighter="shiki" data-ext="csharp" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-csharp"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">[</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">SbBitConverterArray</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#383A42;--shiki-dark:#C678DD">typeof</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">int</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">), </span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">4</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">, </span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">BigAndSmallEndianEncodingMode</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">ABCD</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">)]</span></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">public</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> partial</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B"> Int4</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> { }</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">缓冲与线程</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/buffers-threading.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/buffers-threading.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<h2>位视图</h2>
+<p><code>byte</code> 下面还有位。<code>BitSpan</code> 给 <code>Span&lt;byte&gt;</code> 加一层位索引，<code>BitMemory</code> 换成 <code>Memory&lt;byte&gt;</code>，可以跨 <code>await</code>。</p>
+<div class="language-csharp" data-highlighter="shiki" data-ext="csharp" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-csharp"><span class="line"><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">Span</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">byte</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">> </span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75">buffer</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2"> =</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> stackalloc </span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">byte</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">[</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">4</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">];</span></span>
+<span class="line"><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">BitSpan</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75"> bits</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2"> =</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B"> buffer</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">AsBitSpan</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">bits</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">[</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">3</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">] </span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2">=</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> true</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">bits</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">SetAll</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">false</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">uint</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75"> value</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2"> =</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B"> bits</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">GetUInt32</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">0</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">, </span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">16</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">, </span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">BitOrder</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">Lsb0</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">);</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">编码模式</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/encoding-modes.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/encoding-modes.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>四种模式，决定一个值按什么顺序落进内存。低地址在前。</p>
+<h2>4 字节值</h2>
+<p>以 <code>int 0x12345678</code> 为例：</p>
+<table>
+<thead>
+<tr>
+<th>模式</th>
+<th>字节</th>
+<th>解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DCBA</code></td>
+<td><code>78 56 34 12</code></td>
+<td>小端</td>
+</tr>
+<tr>
+<td><code>ABCD</code></td>
+<td><code>12 34 56 78</code></td>
+<td>大端</td>
+</tr>
+<tr>
+<td><code>BADC</code></td>
+<td><code>34 12 78 56</code></td>
+<td>每个 2 字节单元内部对调</td>
+</tr>
+<tr>
+<td><code>CDAB</code></td>
+<td><code>56 78 12 34</code></td>
+<td>2 字节单元之间对调</td>
+</tr>
+</tbody>
+</table>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">扩展 API</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/extended-api.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/extended-api.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>默认只生成四个核心成员。要池化、要不抛异常、要零拷贝视图，在特性上打开：</p>
+<div class="language-csharp" data-highlighter="shiki" data-ext="csharp" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-csharp"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">[</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">SbBitConverterStruct</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#4078F2;--shiki-dark:#ABB2BF">GenerateExtendedApi</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2"> =</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> true</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">)]</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">[</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">StructLayout</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">LayoutKind</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">Explicit</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">)]</span></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">public</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> partial</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B"> Header</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> { ... }</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">安装与生成器</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/install.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/install.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<h2>装包</h2>
+<div class="language-bash" data-highlighter="shiki" data-ext="bash" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-bash"><span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">dotnet</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> add</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> package</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> SbBitConverter</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">从 0.8 升级</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/migration.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/migration.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>0.9.0 把和 Modbus 无关的部分独立出来，同时调整了位视图参数、锁契约和诊断编号。</p>
+<h2>包变了</h2>
+<table>
+<thead>
+<tr>
+<th>0.8</th>
+<th>0.9</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SbModbus</code> 包里的特性</td>
+<td><code>SbBitConverter</code> 包</td>
+</tr>
+<tr>
+<td><code>SbModbus.Attributes</code></td>
+<td><code>SbBitConverter.Attributes</code></td>
+</tr>
+<tr>
+<td><code>SbModbusStructAttribute</code></td>
+<td><code>SbBitConverterStructAttribute</code></td>
+</tr>
+<tr>
+<td><code>SbModbusArrayAttribute</code></td>
+<td><code>SbBitConverterArrayAttribute</code></td>
+</tr>
+<tr>
+<td>单独引用 <code>Sb.Extensions</code></td>
+<td>不用了，随主包分发</td>
+</tr>
+</tbody>
+</table>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">性能实测</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/performance.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/performance.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>环境：i5-12400、32 GB、Windows 10.0.26300、.NET 10.0.15 x64、Workstation GC、Release、单线程。</p>
+<p>方法：每个操作跑 100 万或 1000 万次，预热 10%，5 轮取中位数。耗时用 <code>Stopwatch</code>，分配用 <code>GC.GetAllocatedBytesForCurrentThread()</code>。</p>
+<h2>数字</h2>
+<table>
+<thead>
+<tr>
+<th>操作</th>
+<th>次数</th>
+<th>耗时</th>
+<th>分配</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4 字节结构体 <code>ToByteArray</code></td>
+<td>100 万</td>
+<td>3.5 ns</td>
+<td>32 B</td>
+</tr>
+<tr>
+<td>4 字节结构体 <code>WriteTo</code></td>
+<td>1000 万</td>
+<td>0.9 ns</td>
+<td>0</td>
+</tr>
+<tr>
+<td><code>new SensorFrame(bytes)</code></td>
+<td>1000 万</td>
+<td>1.6 ns</td>
+<td>0</td>
+</tr>
+<tr>
+<td>16 字节数组容器 <code>ToByteArray</code></td>
+<td>100 万</td>
+<td>35 ns</td>
+<td>40 B</td>
+</tr>
+<tr>
+<td>16 字节数组容器 <code>WriteTo</code></td>
+<td>1000 万</td>
+<td>1.4 ns</td>
+<td>0</td>
+</tr>
+<tr>
+<td><code>new Int4(bytes)</code></td>
+<td>1000 万</td>
+<td>7.5 ns</td>
+<td>0</td>
+</tr>
+<tr>
+<td><code>Int4.AsSpan()</code></td>
+<td>1000 万</td>
+<td>0.5 ns</td>
+<td>0</td>
+</tr>
+<tr>
+<td><code>int.ToByteArray(ABCD)</code></td>
+<td>100 万</td>
+<td>6 ns</td>
+<td>32 B</td>
+</tr>
+<tr>
+<td><code>span.ToT&lt;int&gt;(ABCD)</code></td>
+<td>1000 万</td>
+<td>2.5 ns</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">快速上手</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/quickstart.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/quickstart.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>从空目录到一次完整的编码、解码。</p>
+<div class="language-bash" data-highlighter="shiki" data-ext="bash" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-bash"><span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">dotnet</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> new</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> console</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> -n</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> Demo</span></span>
+<span class="line"><span style="--shiki-light:#0184BC;--shiki-dark:#56B6C2">cd</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> Demo</span></span>
+<span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">dotnet</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> add</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> package</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> SbBitConverter</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">API 与诊断</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/reference.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/reference.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<h2>程序集与命名空间</h2>
+<table>
+<thead>
+<tr>
+<th>程序集</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SbBitConverter</code></td>
+<td>特性、生成器、targets</td>
+</tr>
+<tr>
+<td><code>Sb.Extensions</code></td>
+<td>运行时类型，随主包分发</td>
+</tr>
+</tbody>
+</table>
+<p>特性在 <code>SbBitConverter.Attributes</code>，运行时在 <code>Sb.Extensions.*</code>。</p>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">单例与锁</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/singleton.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/singleton.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p><code>[Singleton]</code> 给 <code>partial class</code> 补一个 <code>Instance</code>，顺带两个锁。没有反射，也不需要继承基类。</p>
+<div class="language-csharp" data-highlighter="shiki" data-ext="csharp" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-csharp"><span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">using</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B"> Sb</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">Extensions</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">Singletons</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">[</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">Singleton</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">]</span></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">public</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> sealed</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> partial</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> class</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B"> ConfigService</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">    private</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF"> ConfigService</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">() { }</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">    public</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> int</span><span style="--shiki-light:#4078F2;--shiki-dark:#ABB2BF"> TimeoutSeconds</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> { </span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">get</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">; </span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">set</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">; } </span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2">=</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> 30</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">var</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75"> config</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2"> =</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B"> ConfigService</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">Instance</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">结构体容器</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/struct-container.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/struct-container.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>字段和偏移都已经由协议定死时，用 <code>[SbBitConverterStruct]</code>。生成器逐个字段读写，不整体复制。</p>
+<h2>声明</h2>
+<div class="language-csharp" data-highlighter="shiki" data-ext="csharp" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-csharp"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">[</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">StructLayout</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">LayoutKind</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">Explicit</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">)]</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">[</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">SbBitConverterStruct</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">BigAndSmallEndianEncodingMode</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">CDAB</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">)]</span></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">public</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> partial</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> struct</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B"> SensorFrame</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">    [</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">FieldOffset</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">0</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">)] </span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">public</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> short</span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75"> Temperature</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">    [</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">FieldOffset</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">2</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">)] </span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">public</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> ushort</span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75"> Humidity</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">}</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">排障</title>
+    <id>https://www.u2sb.com/OpenSw/SbBitConverter/troubleshooting.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbBitConverter/troubleshooting.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<h2>先看症状</h2>
+<table>
+<thead>
+<tr>
+<th>症状</th>
+<th>原因</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CS0636 / CS0625</td>
+<td>缺 <code>[StructLayout(LayoutKind.Explicit)]</code></td>
+<td>补上</td>
+</tr>
+<tr>
+<td>编译通过，成员不存在</td>
+<td>泛型 / 嵌套 / 非 partial</td>
+<td>改成普通 partial struct</td>
+</tr>
+<tr>
+<td>字段读出来是 0</td>
+<td>字段被跳过（SBBIT0002）</td>
+<td>改成可写定长字段</td>
+</tr>
+<tr>
+<td>帧长多一截</td>
+<td><code>char</code> 当 1 字节用了</td>
+<td>换 <code>byte</code></td>
+</tr>
+<tr>
+<td><code>AsSpan()</code> 越界</td>
+<td><code>ElementSize</code> 与元素尺寸不符</td>
+<td>对齐两者</td>
+</tr>
+<tr>
+<td>传 <code>true</code> 后模式不对</td>
+<td>落到旧 <code>ToByteArray(bool)</code></td>
+<td>传枚举</td>
+</tr>
+<tr>
+<td>低目标上调 <code>Locker</code> 的 <code>Lock</code> 专有 API 编译不过</td>
+<td><code>Locker</code> 在旧目标是 <code>object</code></td>
+<td>只用 <code>lock</code> 语句，或升 net9+</td>
+</tr>
+<tr>
+<td>一直抛 <code>TypeInitializationException</code></td>
+<td><code>Lazy = false</code> 且构造失败</td>
+<td>查第一次构造异常</td>
+</tr>
+</tbody>
+</table>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">沙比 Modbus</title>
+    <id>https://www.u2sb.com/OpenSw/SbModbus/</id>
+    <link href="https://www.u2sb.com/OpenSw/SbModbus/"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>Modbus 帧的构造、校验和请求-响应配对。TCP、串口、管道各自成包，协议层只认传输接口。</p>
+<p><a href="https://www.nuget.org/packages/SbModbus/" target="_blank" rel="noopener noreferrer">NuGet</a></p>
+<h2>装什么</h2>
+<div class="language-bash" data-highlighter="shiki" data-ext="bash" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-bash"><span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">dotnet</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> add</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> package</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> SbModbus</span></span>
+<span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">dotnet</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> add</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> package</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> SbModbus.TcpStream</span><span style="--shiki-light:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">          # 以太网</span></span>
+<span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">dotnet</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> add</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> package</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> SbModbus.SerialPortStream</span><span style="--shiki-light:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">   # 串口</span></span>
+<span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">dotnet</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> add</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> package</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> SbModbus.PipeStream</span><span style="--shiki-light:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">         # 命名管道 / 匿名管道</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">客户端</title>
+    <id>https://www.u2sb.com/OpenSw/SbModbus/client.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbModbus/client.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<h2>三种组合</h2>
+<table>
+<thead>
+<tr>
+<th>组合</th>
+<th>传输</th>
+<th>客户端类</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Modbus RTU</td>
+<td><code>SerialPortTransport</code></td>
+<td><code>ModbusRtuClient</code></td>
+</tr>
+<tr>
+<td>RTU over TCP</td>
+<td><code>TcpClientTransport</code></td>
+<td><code>ModbusRtuClient</code></td>
+</tr>
+<tr>
+<td>Modbus TCP</td>
+<td><code>TcpClientTransport</code></td>
+<td><code>ModbusTcpClient</code></td>
+</tr>
+</tbody>
+</table>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">快速上手</title>
+    <id>https://www.u2sb.com/OpenSw/SbModbus/getting-started.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbModbus/getting-started.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<h2>装包</h2>
+<div class="language-bash" data-highlighter="shiki" data-ext="bash" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-bash"><span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">dotnet</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> add</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> package</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> SbModbus</span></span>
+<span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">dotnet</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> add</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> package</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> SbModbus.TcpStream</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">监听总线</title>
+    <id>https://www.u2sb.com/OpenSw/SbModbus/monitor.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbModbus/monitor.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p><code>ModbusRtuClient</code> 能旁听整条 485 总线。自己不发请求，只解析其他主站和设备之间的帧。抓第三方设备、分析现场故障时用。</p>
+<div class="language-csharp" data-highlighter="shiki" data-ext="csharp" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-csharp"><span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">using</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> var</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75"> client</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2"> =</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> new </span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">ModbusRtuClient</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75">transport</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">client</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">OnFrameObserved</span><span style="--shiki-light:#383A42;--shiki-dark:#C678DD"> +=</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">sender</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">, </span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">frame</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">) =></span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">    Console</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">WriteLine</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379">$"</span><span style="--shiki-light:#50A14F;--shiki-dark:#ABB2BF">{</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">frame</span><span style="--shiki-light:#50A14F;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">SlaveId</span><span style="--shiki-light:#50A14F;--shiki-dark:#ABB2BF">}</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> FC</span><span style="--shiki-light:#50A14F;--shiki-dark:#ABB2BF">{</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">frame</span><span style="--shiki-light:#50A14F;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">FunctionCode</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75">X2</span><span style="--shiki-light:#50A14F;--shiki-dark:#ABB2BF">}</span><span style="--shiki-light:#50A14F;--shiki-dark:#ABB2BF"> {(</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">frame</span><span style="--shiki-light:#50A14F;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">Status</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2"> ==</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B"> ModbusResponse</span><span style="--shiki-light:#50A14F;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">ResponseStatus</span><span style="--shiki-light:#50A14F;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">Requesting</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> ?</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "请求"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> :</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "响应"</span><span style="--shiki-light:#50A14F;--shiki-dark:#ABB2BF">)}</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379">"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">};</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">client</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">StartMonitor</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">();</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">配置与排障</title>
+    <id>https://www.u2sb.com/OpenSw/SbModbus/operations.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbModbus/operations.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<h2>版本必须一致</h2>
+<p><code>SbModbus</code> 和三个传输包同版本。主库通过 <code>InternalsVisibleTo</code> 把内部类型暴露给传输包，是二进制耦合；NuGet 的依赖是 <code>&gt;=</code>，拦不住混用。</p>
+<p>混版本的典型现象：编译通过，运行时 <code>TypeLoadException</code>。</p>
+<h2>配置总表</h2>
+<p>客户端：</p>
+<table>
+<thead>
+<tr>
+<th>属性</th>
+<th>默认</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RetryCount</code></td>
+<td>3</td>
+</tr>
+<tr>
+<td><code>RetryOnCrcError</code></td>
+<td><code>false</code></td>
+</tr>
+<tr>
+<td><code>ReadTimeout</code></td>
+<td>2000 ms</td>
+</tr>
+<tr>
+<td><code>WriteTimeout</code></td>
+<td>2000 ms</td>
+</tr>
+<tr>
+<td><code>DiffSidIntervalTime</code></td>
+<td>0</td>
+</tr>
+</tbody>
+</table>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">性能实测</title>
+    <id>https://www.u2sb.com/OpenSw/SbModbus/performance.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbModbus/performance.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>环境：i5-12400、Windows 10.0.26300、.NET 10.0.15 x64、Release、单线程。</p>
+<p>方法：100 万 / 1000 万次循环，预热 10%，5 轮取中位数。耗时用 <code>Stopwatch</code>，分配用 <code>GC.GetAllocatedBytesForCurrentThread()</code>。</p>
+<h2>数字</h2>
+<table>
+<thead>
+<tr>
+<th>操作</th>
+<th>次数</th>
+<th>耗时</th>
+<th>分配</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>解析 8 字节 RTU 请求帧</td>
+<td>100 万</td>
+<td>85 ns</td>
+<td>0</td>
+</tr>
+<tr>
+<td>CRC16，8 字节</td>
+<td>1000 万</td>
+<td>3.4 ns</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">协议参考</title>
+    <id>https://www.u2sb.com/OpenSw/SbModbus/protocol.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbModbus/protocol.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>只列实现相关的布局和常量。抓包对不上时看这页。</p>
+<h2>RTU</h2>
+<div class="language-" data-highlighter="shiki" data-ext style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-"><span class="line"><span>站号 1B | FC 1B | 数据 N B | CRC 2B</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">服务端</title>
+    <id>https://www.u2sb.com/OpenSw/SbModbus/server.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbModbus/server.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>协议服务器和传输服务器分开：前者解析请求、读写数据区；后者监听介质、收帧、按站号路由。</p>
+<h2>TCP 从站</h2>
+<div class="language-csharp" data-highlighter="shiki" data-ext="csharp" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-csharp"><span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">using</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B"> System</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">Net</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">using</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B"> SbModbus</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">Protocol</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">Modbus</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">ModbusServer</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">using</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B"> SbModbus</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">TcpStream</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">var</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75"> transportServer</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2"> =</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> new </span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">TcpTransportServer</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">502</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">);</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">await </span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">transportServer</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">StartAsync</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">();          </span><span style="--shiki-light:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 绑定失败抛异常</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">var</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75"> server</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2"> =</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> new </span><span style="--shiki-light:#C18401;--shiki-dark:#E5C07B">ModbusTcpServer</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">();</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">server</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">UnitIdentifier</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">Add</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">2</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">);                </span><span style="--shiki-light:#A0A1A7;--shiki-light-font-style:italic;--shiki-dark:#7F848E;--shiki-dark-font-style:italic">// 默认只有 1</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">using</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> (</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">var</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75"> regs</span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2"> =</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B"> server</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">HoldingRegisters</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">Lock</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">())</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">    regs</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">[</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">0</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">] </span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2">=</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> 100</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">    regs</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">[</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66">1</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">] </span><span style="--shiki-light:#383A42;--shiki-dark:#56B6C2">=</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> 200</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">await </span><span style="--shiki-light:#383A42;--shiki-dark:#E5C07B">server</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">.</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">StartAsync</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">(</span><span style="--shiki-light:#383A42;--shiki-dark:#E06C75">transportServer</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">);</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">调试助手</title>
+    <id>https://www.u2sb.com/OpenSw/SbModbus/tool.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbModbus/tool.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p><code>SbModbus.Tool</code> 是仓库里的 Avalonia 桌面程序，连设备、发请求、模拟从站、看帧都在这里。源码在仓库里，不发布到 NuGet。</p>
+<div class="language-bash" data-highlighter="shiki" data-ext="bash" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-bash"><span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">dotnet</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> run</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> -c</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> Release</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> --project</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> SbModbus.Tool</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">传输层</title>
+    <id>https://www.u2sb.com/OpenSw/SbModbus/transports.html</id>
+    <link href="https://www.u2sb.com/OpenSw/SbModbus/transports.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[
+<p>协议层不关心介质，只认 <code>ITransport</code>。</p>
+<h2>三个接口</h2>
+<table>
+<thead>
+<tr>
+<th>接口</th>
+<th>管什么</th>
+<th>成员</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ITransportConnection</code></td>
+<td>生命周期</td>
+<td><code>Init</code>、<code>ConnectAsync</code>、<code>DisconnectAsync</code>、<code>ReconnectAsync</code>、<code>IsConnected</code>、<code>Name</code></td>
+</tr>
+<tr>
+<td><code>ITransportIO</code></td>
+<td>收发</td>
+<td><code>OnDataReceived</code>、<code>OnDataSent</code>、<code>ReadAsync</code>、<code>WriteAsync</code></td>
+</tr>
+<tr>
+<td><code>ITransport</code></td>
+<td>事务锁 + 接收环</td>
+<td><code>LockAsync</code>、<code>OpenReader</code>、<code>State</code>、<code>BufferedBytes</code>、<code>OnStateChanged</code></td>
+</tr>
+</tbody>
+</table>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">UnitySbTemplate</title>
+    <id>https://www.u2sb.com/OpenSw/UnitySbTemplate/</id>
+    <link href="https://www.u2sb.com/OpenSw/UnitySbTemplate/"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>沙比使用的 Unity 模板，也许是最适合虚拟仿真开发的模板</p>
+<h2>特性</h2>
+<ul>
+<li>包含大量自定义工具</li>
+<li>完成诸多包的初始化工作</li>
+<li>配置离线工具，可将所有依赖打包，在无网环境使用</li>
+</ul>
+<h2>包含的包</h2>
+<h3>Unity 原生</h3>
+<ul>
+<li>com.unity.2d.sprite</li>
+<li>com.unity.ide.rider</li>
+<li>com.unity.ide.visualstudio</li>
+<li>com.unity.inputsystem</li>
+<li>com.unity.render-pipelines.universal</li>
+<li>com.unity.test-framework</li>
+<li>com.unity.textmeshpro</li>
+<li>com.unity.timeline</li>
+<li>com.unity.ugui</li>
+</ul>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">SbGameObject</title>
+    <id>https://www.u2sb.com/OpenSw/UnitySbTemplate/SbGameObject.html</id>
+    <link href="https://www.u2sb.com/OpenSw/UnitySbTemplate/SbGameObject.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>一个游戏内标记与查找物体的系统。包含运行时，编辑器和代码生成器。</p>
+<h2>使用</h2>
+<p>继承 <code>BaseSbGameObject</code>，绑定在场景中的物体上，添加 Keys，可通过 Keys 查找物体。</p>
+<h2>FindSbGameObject</h2>
+<p>一个用于查找物体的工具。</p>
+<figure></figure>
+<h2>SbGameObjectCodeGen</h2>
+<p>一个代码生成工具，用于生成当前场景中已绑定的 <code>BaseSbGameObject</code> 物体列表。</p>
+<p>会生成类似于下方代码：</p>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">UnityPackageOffline</title>
+    <id>https://www.u2sb.com/OpenSw/UnitySbTemplate/UnityPackageOffline.html</id>
+    <link href="https://www.u2sb.com/OpenSw/UnitySbTemplate/UnityPackageOffline.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>将 upm 包转换为离线，以便在没有网络连接的电脑上使用。</p>
+<h2>使用</h2>
+<p>菜单栏点击 <code>U2SB -&gt; PackageOffline -&gt; ConvertToLocal</code>，并耐心等待 <code>Console</code> 窗口出现 <code>Completed</code>。</p>
+<div class="hint-container tip">
+<p class="hint-container-title">提示</p>
+<p>如果安装的包较多，且电脑性能过差，并且使用机械硬盘，需要等待的时间会非常非常久，请耐心等待，转换完成前不要关闭 UnityEditor。</p>
+</div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">hexo-tag-mmedia</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<div class="hint-container warning">
+<p class="hint-container-title">注意</p>
+<p>此插件已不再维护，不建议使用本插件。</p>
+</div>
+<h2>插件说明</h2>
+<p>hexo 媒体插入插件</p>
+]]></summary>
+    <published>2021-02-23T14:17:12.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">Aplayer</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/aplayer.html</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/aplayer.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>可以插入 aplayer 标签</p>
+<h2>使用</h2>
+<div class="language-twig" data-highlighter="shiki" data-ext="twig" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-twig"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{% </span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">mmedia</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "aplayer"</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "name:songName"</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "url:a.mp3"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> %}</span></span></code></pre></div>]]></summary>
+    <published>2021-02-23T16:38:32.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">ArtPlayer</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/artplayer.html</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/artplayer.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>可以插入 artplayer 标签。</p>
+<h2>使用</h2>
+<div class="language-twig" data-highlighter="shiki" data-ext="twig" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-twig"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{% </span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">mmedia</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "artplayer"</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "url:https://dandoc.u2sb.com/video/%E5%AE%89%E8%A3%85/1-%E6%95%B0%E6%8D%AE%E5%BA%93%E5%AE%89%E8%A3%85.mp4"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> %}</span></span></code></pre></div>]]></summary>
+    <published>2021-03-01T11:13:47.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">Audio</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/audio.html</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/audio.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>可以插入 html5 原生 audio 标签</p>
+<h2>使用</h2>
+<div class="language-twig" data-highlighter="shiki" data-ext="twig" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-twig"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{% </span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">mmedia</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "audio"</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "src:a.mp3"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> %}</span></span></code></pre></div>]]></summary>
+    <published>2021-02-23T16:08:47.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">哔哩哔哩动画</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/bilibili.html</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/bilibili.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>可以插入 bilibili 视频</p>
+<h2>使用</h2>
+<div class="language-twig" data-highlighter="shiki" data-ext="twig" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-twig"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{% </span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">mmedia</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "bilibili"</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "bvid:BV1br4y1P7ND"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> %}</span></span></code></pre></div>]]></summary>
+    <published>2021-02-23T16:39:02.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">开发文档</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/developer-doc.html</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/developer-doc.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<p>本项目接受以 pr 的方式贡献代码。</p>
+<h2>开发基础</h2>
+<p><a href="https://hexo.io/api/" target="_blank" rel="noopener noreferrer">Hexo API</a><br>
+<a href>JavaScript</a><br>
+<a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer">TypeScript</a></p>
+<p>本项目使用 pnpm 作为包管理工具，使用 TypeScript 作为编程语言，Gulp 作为编译引擎。</p>]]></summary>
+    <published>2021-02-24T10:11:33.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">Dplayer</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/dplayer.html</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/dplayer.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>可以插入 dplayer 标签。</p>
+<h2>使用</h2>
+<div class="language-twig" data-highlighter="shiki" data-ext="twig" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-twig"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{% </span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">mmedia</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "dplayer"</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "url:a.mp4"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> %}</span></span></code></pre></div>]]></summary>
+    <published>2021-02-23T16:38:52.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">安装和基本介绍</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/install.html</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/install.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>简介</h2>
+<p><a href="https://github.com/u2sb/hexo-tag-mmedia" target="_blank" rel="noopener noreferrer">hexo-tag-mmedia</a> 是一个能在 Hexo 中快速插入媒体标签的插件，目前支持的标签和平台有（持续开发中）：</p>
+<ul class="task-list-container">
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled">Audio</label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled">Video</label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://github.com/DIYgod/APlayer" target="_blank" rel="noopener noreferrer">Aplayer</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://github.com/metowolf/MetingJS" target="_blank" rel="noopener noreferrer">MetingJS</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://github.com/DIYgod/DPlayer" target="_blank" rel="noopener noreferrer">Dplayer</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://www.bilibili.com/" target="_blank" rel="noopener noreferrer">哔哩哔哩</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://www.ixigua.com/" target="_blank" rel="noopener noreferrer">西瓜视频</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled"><a href>YouTube</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://github.com/zhw2590582/ArtPlayer" target="_blank" rel="noopener noreferrer">ArtPlayer</a></label></li>
+</ul>]]></summary>
+    <published>2021-02-23T14:17:12.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">Meting</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/meting.html</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/meting.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>可以插入 <a href="https://github.com/metowolf/MetingJS" target="_blank" rel="noopener noreferrer">MetingJS</a> 标签。</p>
+<h2>使用</h2>
+<div class="language-twig" data-highlighter="shiki" data-ext="twig" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-twig"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{% </span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">mmedia</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "meting"</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "auto=https://y.qq.com/n/yqq/song/001RGrEX3ija5X.html"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> %}</span></span></code></pre></div>]]></summary>
+    <published>2021-02-23T16:17:48.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">0.X 版本</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/version0.html</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/version0.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<div class="hint-container warning">
+<p class="hint-container-title">注意</p>
+<p>0.x 版本已停止更新，只做兼容和过渡使用，请尽快更新 1.x 版本。</p>
+<p>如果有人愿意接手 0.x 版维护，请及时联系我。</p>
+</div>
+<h2>简介</h2>
+<p>hexo-tag-mmedia 是 MonoLogueChi 自用的一个媒体插入插件，在添加部分功能后发布给大家使用。</p>
+<p>支持的平台</p>
+<ul class="task-list-container">
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://github.com/DIYgod/APlayer" target="_blank" rel="noopener noreferrer">Aplayer</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://github.com/metowolf/MetingJS" target="_blank" rel="noopener noreferrer">Meting</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://github.com/DIYgod/DPlayer" target="_blank" rel="noopener noreferrer">Dplayer</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://www.bilibili.com/" target="_blank" rel="noopener noreferrer">哔哩哔哩</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" checked="checked" disabled="disabled"><a href="https://www.ixigua.com/" target="_blank" rel="noopener noreferrer">西瓜视频</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled"><a href>YouTube</a></label></li>
+<li class="task-list-item"><label class="task-list-item-label"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled"><a href="https://github.com/zhw2590582/ArtPlayer" target="_blank" rel="noopener noreferrer">ArtPlayer</a></label></li>
+</ul>]]></summary>
+    <author>
+      <name>MonoLogueChi</name>
+    </author>
+    <contributor>
+      <name>MonoLogueChi</name>
+    </contributor>
+    <published>2021-02-23T12:41:58.000Z</published>
+    <rights>Copyright by MonoLogueChi</rights>
+  </entry>
+  <entry>
+    <title type="text">Video</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/video.html</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/video.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>可以插入 html5 原生 video 标签</p>
+<h2>使用</h2>
+<div class="language-twig" data-highlighter="shiki" data-ext="twig" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-twig"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{% </span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">mmedia</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "video"</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "src:a.mp4"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> %}</span></span></code></pre></div>]]></summary>
+    <published>2021-02-23T16:16:20.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">西瓜视频</title>
+    <id>https://www.u2sb.com/OpenSw/hexo-tag-mmedia/xigua.html</id>
+    <link href="https://www.u2sb.com/OpenSw/hexo-tag-mmedia/xigua.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>可以插入 西瓜 视频</p>
+<h2>使用</h2>
+<div class="language-twig" data-highlighter="shiki" data-ext="twig" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-twig"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">{% </span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">mmedia</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "xigua"</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "xid=6925997698269053453"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> %}</span></span></code></pre></div>]]></summary>
+    <published>2021-02-23T16:39:18.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">vuepress-plugin-sbaudio</title>
+    <id>https://www.u2sb.com/OpenSw/vuepress-plugin-sbaudio/</id>
+    <link href="https://www.u2sb.com/OpenSw/vuepress-plugin-sbaudio/"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>一个能在 Vuepress 中快使用 APlayer 和 MetingJS 的插件</p>
+<h2>感谢</h2>
+<p>本项目依赖以下项目</p>
+<ul>
+<li><a href="https://github.com/DIYgod/APlayer" target="_blank" rel="noopener noreferrer">APlayer</a> (<a href="https://github.com/DIYgod/APlayer/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a>)</li>
+</ul>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">APlayer</title>
+    <id>https://www.u2sb.com/OpenSw/vuepress-plugin-sbaudio/aplayer.html</id>
+    <link href="https://www.u2sb.com/OpenSw/vuepress-plugin-sbaudio/aplayer.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>在页面插入 APlayer 播放器。</p>
+<h2>使用</h2>
+<div class="language-html" data-highlighter="shiki" data-ext="html" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-html"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="--shiki-light:#50A14F;--shiki-dark:#E06C75">APlayer</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> :audio</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">=</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379">"audio"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> /></span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">script</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> setup</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">></span></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">  const</span><span style="--shiki-light:#986801;--shiki-dark:#E5C07B"> audio</span><span style="--shiki-light:#0184BC;--shiki-dark:#56B6C2"> =</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">    title</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "年轻人要热爱祖国"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">    artist</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "音阙诗听/赵方婧"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">    url</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "/assets/audio/年轻人要热爱祖国.mp3"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">    lrc</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "/assets/audio/年轻人要热爱祖国.lrc"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">    cover</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span></span>
+<span class="line"><span style="--shiki-light:#50A14F;--shiki-dark:#98C379">      "https://sm.sm9.top/api/music?server=Tencent&#x26;type=pic&#x26;id=001gv6xI4BNGiP"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">  };</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">&#x3C;/</span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">script</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">></span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">APlayerGlobal</title>
+    <id>https://www.u2sb.com/OpenSw/vuepress-plugin-sbaudio/aplayerGlobal.html</id>
+    <link href="https://www.u2sb.com/OpenSw/vuepress-plugin-sbaudio/aplayerGlobal.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>全局音乐播放器</p>
+<h2>使用</h2>
+<p>全局音乐播放列表来自两部分，分别是 <code>aplayerGlobalAudios</code> 和 <code>metingOptions.list</code>，两部分共同组合为播放列表。</p>
+<div class="language-ts" data-highlighter="shiki" data-ext="ts" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-ts"><span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">import</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> { </span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">defineUserConfig</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> } </span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">from</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "vuepress"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">import</span><span style="--shiki-light:#E45649;--shiki-dark:#E06C75"> sbaudio</span><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD"> from</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "vuepress-plugin-sbaudio"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#A626A4;--shiki-dark:#C678DD">export</span><span style="--shiki-light:#E45649;--shiki-dark:#C678DD"> default</span><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF"> defineUserConfig</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">({</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">  plugins</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> [</span></span>
+<span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">    sbaudio</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">({</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">      aplayerGlobalOptions</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">        autoplay</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> false</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">        theme</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "#2980b9"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">        loop</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "all"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">        order</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "list"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">        preload</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "auto"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">        volume</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> 0.7</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">        mutex</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> true</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">        lrcType</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> 3</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">        listFolded</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> false</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">        listMaxHeight</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "540px"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">      },</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">      aplayerGlobalAudios</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> [],</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">      metingOptions</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> {</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">        list</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> [</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">          {</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">            type</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "playlist"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#E45649;--shiki-dark:#E06C75">            id</span><span style="--shiki-light:#0184BC;--shiki-dark:#ABB2BF">:</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> "3045842790"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">,</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">          },</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">        ],</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">      },</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">    }),</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">  ],</span></span>
+<span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">});</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">安装和配置</title>
+    <id>https://www.u2sb.com/OpenSw/vuepress-plugin-sbaudio/install.html</id>
+    <link href="https://www.u2sb.com/OpenSw/vuepress-plugin-sbaudio/install.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>安装</h2>
+<div class="language-bash" data-highlighter="shiki" data-ext="bash" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-bash"><span class="line"><span style="--shiki-light:#4078F2;--shiki-dark:#61AFEF">pnpm</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> add</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> -D</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> vuepress-plugin-sbaudio</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379"> aplayer</span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">Meting</title>
+    <id>https://www.u2sb.com/OpenSw/vuepress-plugin-sbaudio/meting.html</id>
+    <link href="https://www.u2sb.com/OpenSw/vuepress-plugin-sbaudio/meting.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>使用 Meting API 插入 APlayer 播放器</p>
+<h2>使用</h2>
+<div class="language-html" data-highlighter="shiki" data-ext="html" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-html"><span class="line"><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">&#x3C;</span><span style="--shiki-light:#50A14F;--shiki-dark:#E06C75">Meting</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> id</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">=</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379">"1391894332"</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> server</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">=</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379">"netease"</span><span style="--shiki-light:#986801;--shiki-dark:#D19A66"> type</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF">=</span><span style="--shiki-light:#50A14F;--shiki-dark:#98C379">"song"</span><span style="--shiki-light:#383A42;--shiki-dark:#ABB2BF"> /></span></span></code></pre></div>]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">DMW-BLK22 松下相机假电池</title>
+    <id>https://www.u2sb.com/OpenHw/CameraBattery/DMW-BLK22/</id>
+    <link href="https://www.u2sb.com/OpenHw/CameraBattery/DMW-BLK22/"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>简介</h2>
+<p>DMW-BLK22 松下相机假电池，适用于 LUMIX S5 等机型，输入电压 10-18V，输出电压 8.1V，带有 PD 和 QC 诱骗电路，支持快充输入。详见 <a href="https://oshwhub.com/monologuechi/dmw-blk22-xiang-ji-jia-dian-chi" target="_blank" rel="noopener noreferrer">立创开源</a></p>
+<h2>PCB</h2>
+<h3>整体</h3>
+<p>左侧输入，右侧输出，打样时忘记加丝印了，新版工程文件已加丝印。左上角为诱骗电路，如不使用快充输入，无需焊接。</p>]]></summary>
+    <published>2022-10-06T15:56:00.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">SB00</title>
+    <id>https://www.u2sb.com/OpenHw/ObsKeyboard/SB00/</id>
+    <link href="https://www.u2sb.com/OpenHw/ObsKeyboard/SB00/"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>简介</h2>
+<p>一款 OBS 导播键盘，命名为 SB00，开源项目见 <a href="https://github.com/u2sb/ObsKeyBoard-SB00" target="_blank" rel="noopener noreferrer">https://github.com/u2sb/ObsKeyBoard-SB00</a>。</p>
+<h2>特点</h2>
+<ul>
+<li>USB TYPE B 接口，坚实可靠</li>
+<li>机械键盘 MX 轴，价格便宜，方便 DIY 和维修</li>
+<li>ESP32-S2 模组，价格便宜，容易买到，方便 DIY</li>
+<li>电路简单，方便 DIY 和维护，新手也能焊接</li>
+<li>固件使用 Arduino 开发，与上位机使用串口通信，开发简单</li>
+</ul>]]></summary>
+    <published>2022-05-12T16:45:30.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">ThirdPartyPackageExt</title>
+    <id>https://www.u2sb.com/OpenSw/UnitySbTemplate/ThirdPartyPackageExt/</id>
+    <link href="https://www.u2sb.com/OpenSw/UnitySbTemplate/ThirdPartyPackageExt/"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>介绍</h2>
+<p>包含诸多第三方包拓展。</p>
+]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+  <entry>
+    <title type="text">UniTask.YooAsset</title>
+    <id>https://www.u2sb.com/OpenSw/UnitySbTemplate/ThirdPartyPackageExt/UniTask.YooAsset.html</id>
+    <link href="https://www.u2sb.com/OpenSw/UnitySbTemplate/ThirdPartyPackageExt/UniTask.YooAsset.html"/>
+    <updated>2026-12-12T16:27:43.000Z</updated>
+    <summary type="html"><![CDATA[<h2>说明</h2>
+<p>YooAsset 的 UniTask 拓展。</p>
+]]></summary>
+    <published>2026-12-12T16:27:43.000Z</published>
+  </entry>
+</feed>
