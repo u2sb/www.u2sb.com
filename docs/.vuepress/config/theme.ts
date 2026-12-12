@@ -36,6 +36,9 @@ export default hopeTheme({
   markdown,
 
   plugins: {
+    // 滚动时不再写入 URL hash，避免锚点定位导致反复滚动
+    activeHeaderLinks: false,
+
     icon: {
       assets: "iconify",
     },
