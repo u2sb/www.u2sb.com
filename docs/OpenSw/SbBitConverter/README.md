@@ -80,3 +80,4 @@ i5-12400、.NET 10、Release、单线程：4 字节结构体编码约 4 ns（分
 - [缓冲与线程](buffers-threading.md)
 - [API 与诊断](reference.md)
 - [性能实测](performance.md) / [排障](troubleshooting.md) / [迁移](migration.md)
+- 实战示例：[Pmc400 状态帧](pmc400-status.md) / [RT300 电源设置](rt300-setting.md) / [Unity Float3](unity-float3.md)

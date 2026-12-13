@@ -30,13 +30,13 @@ uint value = bits.GetUInt32(0, 16, BitOrder.Lsb0);
 
 ## 环形缓冲
 
-核心是 `SpscRingBuffer<T>`：单生产者、单读者、无锁、定容、写满覆盖最旧。
+核心是 `SpscRingBuffer<T>`：单生产者、无锁、定容、写满覆盖最旧。读端是只读快照语义，多个线程可以同时 `Peek` 观察；推进消费（`Advance`）的仍要单线程，多个消费线程得在外部协调。
 
 其余类型是不同外壳：
 
 | 类型 | 线程安全 | 场景 |
 |---|---|---|
-| `SpscRingBuffer<T>` | 单写单读 | 采集线程写、处理线程读 |
+| `SpscRingBuffer<T>` | 单写多读，消费单线程 | 采集线程写，多线程观察，单线程消费 |
 | `FixedSizeRingBuffer<T>` | 否 | 单线程，要 `IReadOnlyList<T>` |
 | `ConcurrentFixedSizeRingBuffer<T>` | `SpinLock` | 多线程，竞争不激烈 |
 | `AsyncFixedSizeRingBuffer<T>` | 异步锁 | 读写都要 `await` |
@@ -99,7 +99,7 @@ using (_rw.EnterWriteLockScope())
 
 | 场景 | 选择 |
 |---|---|
-| 一写一读，覆盖最旧 | `SpscRingBuffer<T>` |
+| 单写多读（消费单线程），覆盖最旧 | `SpscRingBuffer<T>` |
 | 单线程按索引访问 | `FixedSizeRingBuffer<T>` |
 | 多线程短临界区 | `lock`；单例里用 `Locker` |
 | 临界区里有 `await` | `AsyncLock` |

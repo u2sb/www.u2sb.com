@@ -2,10 +2,6 @@
 title: 数组容器
 icon: mdi:view-array-outline
 order: 0060
-redirectFrom:
-  - /OpenSw/SbModbus/SbBitConverter/Examples/Pmc400Status.html
-  - /OpenSw/SbModbus/SbBitConverter/Examples/RT300Setting.html
-  - /OpenSw/SbModbus/SbBitConverter/Examples/Unity-Float3.html
 ---
 
 # 数组容器
